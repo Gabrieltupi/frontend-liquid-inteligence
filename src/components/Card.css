@@ -1,0 +1,14 @@
+.card {
+  background-color: var(--white);
+  border-radius: var(--space-2);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-6);
+  margin-bottom: var(--space-6);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+/* Aplica o hover-lift do animations.css */
+.card.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}

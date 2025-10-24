@@ -1,0 +1,60 @@
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8);
+}
+
+.loading-container.full-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(255, 255, 255, 0.8);
+  z-index: 1000;
+}
+
+.spinner {
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-top: 4px solid var(--primary-solid);
+  border-radius: 50%;
+  width: var(--space-8);
+  height: var(--space-8);
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-message {
+  margin-top: var(--space-4);
+  font-family: var(--font-primary);
+  color: var(--gray-600);
+  font-size: var(--text-base);
+}
+
+/* Shimmer effect styles */
+.loading-shimmer-container {
+  padding: var(--space-6);
+  background-color: var(--white);
+  border-radius: var(--space-2);
+  box-shadow: var(--shadow-sm);
+}
+
+.loading-shimmer-bar {
+  height: var(--space-4);
+  margin-bottom: var(--space-3);
+  border-radius: var(--space-1);
+}
+
+.loading-shimmer-bar.short {
+  width: 60%;
+}
+
+.loading-shimmer-bar.medium {
+  width: 80%;
+}

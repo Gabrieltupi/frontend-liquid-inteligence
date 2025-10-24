@@ -1,0 +1,109 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--gray-50);
+}
+
+.hero-section {
+  background: var(--primary); /* Gradiente de fundo */
+  color: var(--white);
+  padding: var(--space-32) var(--space-8);
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  box-shadow: var(--shadow-xl);
+}
+
+.hero-content {
+  max-width: 800px;
+  animation: fadeIn 1s var(--ease-out);
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: var(--text-5xl);
+  font-weight: var(--font-extrabold);
+  margin-bottom: var(--space-4);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.hero-subtitle {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-8);
+  opacity: 0.9;
+}
+
+.features-section {
+  padding: var(--space-16) var(--space-8);
+  text-align: center;
+  background-color: var(--gray-100);
+}
+
+.features-title {
+  font-family: var(--font-display);
+  font-size: var(--text-4xl);
+  color: var(--gray-900);
+  margin-bottom: var(--space-12);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-8);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  text-align: left;
+  padding: var(--space-8);
+  background-color: var(--white);
+  border-radius: var(--space-2);
+  box-shadow: var(--shadow-md);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.feature-card h3 {
+  font-family: var(--font-display);
+  color: var(--primary-solid);
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-3);
+}
+
+.feature-card p {
+  color: var(--gray-600);
+  font-size: var(--text-base);
+}
+
+.home-footer {
+  background-color: var(--gray-900);
+  color: var(--gray-400);
+  text-align: center;
+  padding: var(--space-8);
+  margin-top: auto;
+  font-size: var(--text-sm);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: var(--text-4xl);
+  }
+  .hero-subtitle {
+    font-size: var(--text-lg);
+  }
+  .features-title {
+    font-size: var(--text-3xl);
+  }
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}

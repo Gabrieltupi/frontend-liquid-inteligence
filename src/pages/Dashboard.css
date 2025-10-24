@@ -1,0 +1,122 @@
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--gray-100);
+}
+
+.dashboard-header {
+  background: var(--gray-900);
+  color: var(--white);
+  padding: var(--space-4) var(--space-8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--shadow-md);
+}
+
+.dashboard-title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  margin: 0;
+  color: var(--white);
+}
+
+.dashboard-header .button.outline {
+  border-color: var(--gray-500);
+  color: var(--gray-300);
+}
+
+.dashboard-header .button.outline:hover {
+  background-color: var(--gray-700);
+  color: var(--white);
+}
+
+.dashboard-main {
+  flex-grow: 1;
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.search-card {
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+  padding: var(--space-8);
+  margin-bottom: var(--space-12);
+  background: linear-gradient(135deg, var(--white) 0%, var(--gray-50) 100%);
+  box-shadow: var(--shadow-xl);
+}
+
+.search-title {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  color: var(--gray-900);
+  margin-bottom: var(--space-6);
+}
+
+.search-form {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.search-form .input-group {
+  flex-grow: 1;
+  margin-bottom: 0;
+}
+
+.search-form .button {
+  flex-shrink: 0;
+  min-width: 120px;
+  margin-top: 0;
+}
+
+.info-section {
+  max-width: 800px;
+  text-align: center;
+  padding: var(--space-8);
+  background-color: var(--white);
+  border-radius: var(--space-2);
+  box-shadow: var(--shadow-md);
+}
+
+.info-title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  color: var(--primary-solid);
+  margin-bottom: var(--space-4);
+}
+
+.info-text {
+  font-size: var(--text-lg);
+  color: var(--gray-700);
+}
+
+.dashboard-footer {
+  background-color: var(--gray-900);
+  color: var(--gray-400);
+  text-align: center;
+  padding: var(--space-4);
+  font-size: var(--text-sm);
+  margin-top: auto;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .dashboard-header {
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+  .dashboard-title {
+    font-size: var(--text-xl);
+  }
+  .search-form {
+    flex-direction: column;
+  }
+  .search-form .button {
+    width: 100%;
+  }
+}
