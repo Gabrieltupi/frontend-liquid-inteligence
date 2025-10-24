@@ -1,7 +1,7 @@
 import axios from 'axios';
 import { toast } from 'react-hot-toast';
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:3000/dev';
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://y8a1kr1ku9.execute-api.us-east-1.amazonaws.com/dev';
 
 const api = axios.create({
   baseURL: API_BASE_URL,

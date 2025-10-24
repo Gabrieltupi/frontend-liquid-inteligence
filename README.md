@@ -1,16 +1,89 @@
-# React + Vite
+# 🏠 Liquid Location Intelligence - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📋 Sobre o Projeto
 
-Currently, two official plugins are available:
+Frontend da **Liquid Location Intelligence** - Interface React para análise de localizações brasileiras com dados geográficos, econômicos e climáticos.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tecnologias
 
-## React Compiler
+- **React 19** + **Vite** + **Context API**
+- **Axios** para chamadas HTTP
+- **React Router DOM** para navegação
+- **React Hook Form** para formulários
+- **React Hot Toast** para notificações
+- **React Icons** para ícones
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🎯 Funcionalidades
 
-## Expanding the ESLint configuration
+- 🔐 **Autenticação** (Login/Registro)
+- 🏠 **Dashboard** com busca de localização
+- 📊 **Análise completa** (geográfica, econômica, climática)
+- 📱 **Interface responsiva**
+- 🔄 **Integração com backend** AWS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Execução
+
+### **Instalação**
+```bash
+npm install
+```
+
+### **Desenvolvimento**
+```bash
+npm run dev
+```
+
+### **Build**
+```bash
+npm run build
+```
+
+### **Preview**
+```bash
+npm run preview
+```
+
+## 🔗 Integração
+
+O frontend consome automaticamente a API backend:
+- **URL**: `https://y8a1kr1ku9.execute-api.us-east-1.amazonaws.com/dev`
+- **Autenticação**: JWT Bearer Token
+- **Endpoints**: `/api/auth/*`, `/api/location/*`, `/health`
+
+## 📁 Estrutura
+
+```
+src/
+├── components/          # Componentes reutilizáveis
+│   ├── Button.jsx
+│   ├── Card.jsx
+│   ├── Input.jsx
+│   └── Loading.jsx
+├── pages/              # Páginas da aplicação
+│   ├── Home.jsx
+│   ├── Login.jsx
+│   ├── Register.jsx
+│   ├── Dashboard.jsx
+│   └── Results.jsx
+├── services/           # Serviços de API
+│   ├── api.js
+│   └── auth.js
+├── context/           # Context API
+│   └── AuthContext.jsx
+└── styles/           # Estilos CSS
+    ├── globals.css
+    ├── variables.css
+    └── animations.css
+```
+
+## 🎯 Uso
+
+1. **Registrar** novo usuário
+2. **Fazer login** com credenciais
+3. **Buscar localização** (CEP, cidade, bairro)
+4. **Visualizar análise** completa
+5. **Logout** quando necessário
+
+---
+
+**Status**: ✅ **Frontend 100% funcional e integrado**
